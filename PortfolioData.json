@@ -1,0 +1,276 @@
+{
+    "personal": {
+        "name": "Manan Balwani",
+        "firstName": "Manan",
+        "lastName": "Balwani",
+        "initials": "MB",
+        "title": "Software Development Engineer I",
+        "currentPosition": "SDE I",
+        "company": "CarTrade Tech",
+        "location": "Navi Mumbai, Maharashtra",
+        "email": "mananbalwani1512@gmail.com",
+        "phone": "+91 96857 42221",
+        "linkedin": "https://linkedin.com/in/manan-balwani",
+        "github": "https://github.com/MananBalwani1512",
+        "tagline": "Building high-performance, production-scale systems for millions of users — from event-driven microservices to conversion-driving React UIs.",
+        "about": [
+            "A Software Development Engineer at CarTrade Tech, powering two of India's largest automotive platforms — CarWale and BikeWale — serving millions of daily users.",
+            "My work lives at the intersection of backend systems design and frontend craft. I design event-driven microservices with C# and ASP.NET Core, while shipping React UIs that move real business metrics — like the Snackbar migration that doubled lead generation overnight.",
+            "Computer Engineering graduate from IET DAVV (DGPA 8.73). Competitive programmer. Performance-first engineering mindset. Also building frameworks from scratch — because understanding internals matters."
+        ],
+        "stats": [
+            { "num": "1+", "label": "Year at CarTrade" },
+            { "num": "3M+", "label": "Users Impacted" },
+            { "num": "200%", "label": "Lead Lift (Snackbar)" }
+        ]
+    },
+    "hero": {
+        "eyebrow": "Software Development Engineer",
+        "heading": {
+            "main": "Manan",
+            "highlight": "Balwani."
+        },
+        "subtitle": "Building high-performance, production-scale systems for millions of users — from event-driven microservices to conversion-driving React UIs. I don't just write code; I obsess over impact.",
+        "cta": [
+            { "text": "View My Work", "type": "primary" },
+            { "text": "Download Resume", "type": "ghost" }
+        ],
+        "status": "SDE I · CarTrade Tech · Navi Mumbai"
+    },
+    "about": {
+        "label": "01 — About",
+        "heading": {
+            "main": "Hello, I'm",
+            "highlight": "Manan Balwani."
+        },
+        "paragraphs": [
+            "A Software Development Engineer at CarTrade Tech, powering two of India's largest automotive platforms — CarWale and BikeWale — serving millions of daily users.",
+            "My work lives at the intersection of backend systems design and frontend craft. I design event-driven microservices with C# and ASP.NET Core, while shipping React UIs that move real business metrics — like the Snackbar migration that doubled lead generation overnight.",
+            "Computer Engineering graduate from IET DAVV (DGPA 8.73). Competitive programmer. Performance-first engineering mindset. Also building frameworks from scratch — because understanding internals matters."
+        ],
+        "stats": [
+            { "num": "1+", "label": "Year at CarTrade" },
+            { "num": "3M+", "label": "Users Impacted" },
+            { "num": "200%", "label": "Lead Lift (Snackbar)" }
+        ]
+    },
+    "skills": {
+        "label": "02 — Skills",
+        "heading": "What I build<br />and how I build it.",
+        "items": [
+            {
+                "icon": "▣",
+                "name": "Backend & APIs",
+                "subtitle": "ASP.NET Core · RESTful · gRPC",
+                "level": 93,
+                "tags": ["ASP.NET Core", "C#", "Web API", "Entity Framework", "LINQ", "gRPC"]
+            },
+            {
+                "icon": "◈",
+                "name": "Frontend",
+                "subtitle": "React.js · Component-driven",
+                "level": 78,
+                "tags": ["React.js", "JavaScript", "HTML", "CSS"]
+            },
+            {
+                "icon": "◆",
+                "name": "Microservices & Messaging",
+                "subtitle": "Event-driven · Scalable architecture",
+                "level": 86,
+                "tags": ["Microservices", "RabbitMQ", "Redis", ".NET Core"]
+            },
+            {
+                "icon": "◇",
+                "name": "Databases & Caching",
+                "subtitle": "Relational · Geo-queries · In-memory",
+                "level": 80,
+                "tags": ["MySQL", "Redis Geo", "SQL"]
+            },
+            {
+                "icon": "○",
+                "name": "Testing & Quality",
+                "subtitle": "Unit testing · Coverage · TDD",
+                "level": 74,
+                "tags": ["xUnit", "Moq", "Postman"]
+            },
+            {
+                "icon": "□",
+                "name": "Engineering Principles",
+                "subtitle": "Design for scale & maintainability",
+                "level": 88,
+                "tags": ["SOLID", "OOP", "Design Patterns", "DI", "Auth"]
+            }
+        ],
+        "languages": ["C#", "Java", "JavaScript", "SQL"]
+    },
+    "experience": {
+        "label": "03 — Experience",
+        "heading": "Where I've<br />shipped real things.",
+        "items": [
+            {
+                "date": "April 2026 — Present",
+                "role": "Software Development Engineer I",
+                "company": "CarTrade Tech Ltd.",
+                "location": "Navi Mumbai",
+                "bullets": [
+                    "Designed a PII data redaction system using reflection-based processing in C# and ASP.NET — ensuring compliance with data protection standards across all user records.",
+                    "Built the Vehicle Assistance feature with ASP.NET Core + React.js, integrating Zoho Flow for a payment-centric lead and booking workflow — streamlining the full purchase lifecycle.",
+                    "Developed a geo-based dealer search service using Redis Geolocation and C# — enabling real-time nearest dealer discovery from user latitude/longitude coordinates."
+                ],
+                "tags": ["C#", "ASP.NET Core", "React.js", "Redis Geo", "Zoho Flow", "Reflection"]
+            },
+            {
+                "date": "June 2025 — March 2026",
+                "role": "Associate Software Development Engineer",
+                "company": "CarTrade Tech Ltd.",
+                "location": "Navi Mumbai",
+                "bullets": [
+                    "Designed city-level traffic capping logic using C#, ASP.NET Core, and RabbitMQ — improving campaign distribution efficiency across microservices.",
+                    "Refactored Version Page APIs, eliminating redundant calls and cutting latency by ~2–3ms on high-traffic endpoints.",
+                    "Migrated Snackbar UI from HTML to React — resulting in a 200% increase in leads directly attributable to the component.",
+                    "Hosted internal knowledge session on gRPC with .NET for the engineering team."
+                ],
+                "tags": ["C#", "ASP.NET Core", "RabbitMQ", "React.js", "gRPC", "Microservices"]
+            },
+            {
+                "date": "Jan 2025 — May 2025",
+                "role": "Associate SDE Intern",
+                "company": "CarTrade Tech Ltd.",
+                "location": "Navi Mumbai",
+                "bullets": [
+                    "Eliminated a redundant Dealer microservice call on the Images page — reducing latency ~1–2% for a page serving 3M+ users.",
+                    "Enriched the lead object with user device information, enabling better tracking and downstream analytics.",
+                    "Built and maintained unit tests with xUnit and Moq, improving code coverage and system reliability."
+                ],
+                "tags": ["C#", "ASP.NET Core", "React.js", "xUnit", "Moq"]
+            }
+        ]
+    },
+    "projects": {
+        "label": "04 — Projects",
+        "heading": "Built from<br />scratch.",
+        "items": [
+            {
+                "num": "01",
+                "featured": true,
+                "title": "Spring Boot Clone",
+                "description": "A custom Java web framework on Apache Tomcat that eliminates boilerplate servlet code — giving devs a Spring Boot-like annotation-driven experience from scratch. Includes a full annotation system (@Get, @Post, @Path, @Autowired, @SecuredAccess, scope injections), auto-generated JavaScript AJAX wrappers for every API, and a PDF service document generator.",
+                "tags": ["Java", "Servlets", "Reflection", "Annotations", "Apache Tomcat", "JavaScript"],
+                "github": "https://github.com/MananBalwani1512/Spring-Boot-Clone",
+                "preview": ["@Path(\"/user\")", "@Get", "@Autowired(\"session\")", "→ Auto AJAX wrapper", "→ PDF ServiceDoc"]
+            },
+            {
+                "num": "02",
+                "featured": false,
+                "title": "ORM Framework",
+                "description": "A zero-boilerplate Java ORM built from scratch — auto-generates entity classes from DB schema, handles all CRUD operations, and features a fluent query builder with .where().gt().lt().eq().fire() chaining. Includes @Cacheable in-memory caching for blazing-fast reads without writing a single line of SQL.",
+                "tags": ["Java", "JDBC", "Reflection", "Annotations", "In-Memory Cache", "Query Builder"],
+                "github": "https://github.com/MananBalwani1512/ORM-FrameWork"
+            }
+        ]
+    },
+    "achievements": {
+        "label": "05 — Achievements",
+        "heading": "Recognized<br />performance.",
+        "items": [
+            {
+                "icon": "⚡",
+                "num": "Top 33%",
+                "title": "LeetCode Contests",
+                "desc": "Consistently ranked in the top third across LeetCode competitive programming contests — strong DSA and algorithmic problem-solving fundamentals."
+            },
+            {
+                "icon": "🏆",
+                "num": "#2,940",
+                "title": "TCS CodeVita Season 11",
+                "desc": "Global Rank 2940 among thousands of participants worldwide in one of the largest competitive programming contests."
+            },
+            {
+                "icon": "🎯",
+                "num": "#8,848",
+                "title": "TCS CodeVita Season 12",
+                "desc": "Global Rank 8848 — consistent performance across back-to-back editions of TCS CodeVita."
+            }
+        ]
+    },
+    "certifications": {
+        "label": "06 — Certifications",
+        "heading": "Always<br />learning.",
+        "items": [
+            {
+                "logo": "AI",
+                "title": "Introduction to Model Context Protocol",
+                "issuer": "Anthropic",
+                "date": "Issued April 2026",
+                "credentialId": "xswapxdk59iq",
+                "url": "https://verify.skilljar.com/c/xswapxdk59iq"
+            },
+            {
+                "logo": "AI",
+                "title": "Introduction to Agent Skills",
+                "issuer": "Anthropic",
+                "date": "Issued April 2026",
+                "credentialId": "q7mjkv56fx2i",
+                "url": "https://verify.skilljar.com/c/q7mjkv56fx2i"
+            },
+            {
+                "logo": "AI",
+                "title": "Claude Code in Action",
+                "issuer": "Anthropic",
+                "date": "Issued April 2026",
+                "credentialId": "83b36g7e5bty",
+                "url": "https://verify.skilljar.com/c/83b36g7e5bty"
+            }
+        ]
+    },
+    "contact": {
+        "label": "07 — Contact",
+        "heading": {
+            "main": "Let's build something",
+            "highlight": "remarkable",
+            "end": "together."
+        },
+        "subtitle": "Open to interesting engineering problems, collaborations, and conversations — about microservices, performance, or framework internals.",
+        "links": [
+            {
+            "type": "email",
+            "icon": "✉",
+            "label": "Email",
+            "text": "mananbalwani1512@gmail.com",
+            "href": "mailto:${mananbalwani1512@gmail.com}",
+            "primary": true
+            },
+            {
+            "type": "linkedin",
+            "icon": "in",
+            "label": "LinkedIn",
+            "text": "LinkedIn",
+            "href": "https://linkedin.com/in/manan-balwani"
+            },
+            {
+            "type": "github",
+            "icon": "⌥",
+            "label": "GitHub",
+            "text": "GitHub",
+            "href": "https://github.com/MananBalwani1512"
+            },
+            {
+            "type": "phone",
+            "icon": "📞",
+            "label": "Phone",
+            "text": "+91 96857 42221",
+            "href": "tel:+919685742221"
+            }
+        ],
+        "availability": "Available for freelance & full-time opportunities"
+    },
+    "navigation": {
+        "links": [
+            { "label": "About", "href": "#about" },
+            { "label": "Skills", "href": "#skills" },
+            { "label": "Experience", "href": "#experience" },
+            { "label": "Projects", "href": "#projects" },
+            { "label": "Contact", "href": "#contact" }
+        ]
+    }
+}
