@@ -22,7 +22,8 @@
             { "num": "1+", "label": "Year at CarTrade" },
             { "num": "3M+", "label": "Users Impacted" },
             { "num": "200%", "label": "Lead Lift (Snackbar)" }
-        ]
+        ],
+        "reumeUrl": "https://drive.google.com/file/d/1fgLTmDLqu4CU1IvWsOvzBu6VkUwRhxre/view?usp=sharing"
     },
     "hero": {
         "eyebrow": "Software Development Engineer",
