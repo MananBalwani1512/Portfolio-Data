@@ -33,8 +33,8 @@
         },
         "subtitle": "Building high-performance, production-scale systems for millions of users — from event-driven microservices to conversion-driving React UIs. I don't just write code; I obsess over impact.",
         "cta": [
-            { "text": "View My Work", "type": "primary" },
-            { "text": "Download Resume", "type": "ghost" }
+            { "text": "View My Work", "type": "primary", "link": "#experience" },
+            { "text": "Download Resume", "type": "ghost", "link": "https://drive.google.com/file/d/1fgLTmDLqu4CU1IvWsOvzBu6VkUwRhxre/view?usp=sharing" }
         ],
         "status": "SDE I · CarTrade Tech · Navi Mumbai"
     },
